@@ -1,20 +1,15 @@
-# Facebook UI Practice
+# facebook
 
-A Flutter practice app with a Facebook inspired login and news feed interface.
+A new Flutter project.
 
-## Included
+## Getting Started
 
-- Splash, login, and feed screens.
-- Local form checks for an email or phone number and password.
-- Reusable story, post, navigation, and input widgets.
-- Centralized colors, labels, and image asset paths.
+This project is a starting point for a Flutter application.
 
-The login is a UI demo. It does not send or save credentials.
+A few resources to get you started if this is your first Flutter project:
 
-## Run
+- [Learn Flutter](https://docs.flutter.dev/)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/cookbook)
 
-Run `flutter pub get`, then `flutter run` from the project folder.
-
-## Demo
-
-[Open the demo video](Facebook_Demo.mp4)
+For help getting started with Flutter development, view the [online documentation](https://docs.flutter.dev/), which offers tutorials, samples, guidance on mobile development, and a full API reference.
