@@ -15,8 +15,8 @@ class FacebookTabBar extends StatelessWidget {
 
   static const _icons = <IconData>[
     Icons.home_outlined,
-    Icons.ondemand_video_outlined,
-    Icons.storefront_outlined,
+    Icons.ondemand_video,
+    Icons.storefront,
     Icons.people_outline,
     Icons.notifications_none,
     Icons.menu,
